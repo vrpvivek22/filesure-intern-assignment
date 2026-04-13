@@ -8,7 +8,7 @@ from pymongo import MongoClient, ASCENDING
 
 client = MongoClient("mongodb+srv://vivek:Vk25082003@nodeexpressproject.unlir6n.mongodb.net/filesure")
 db = client["filesure"]
-collection = db["companies"]
+collection = db["company_records"]
 
 collection.drop()
 print("✅ Connected to MongoDB. Starting data ingestion...\n")
