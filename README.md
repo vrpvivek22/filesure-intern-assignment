@@ -180,7 +180,7 @@ Returns a single company by its MongoDB `_id`.
 
 ## 🧹 Data Cleaning Decisions
 
-| Issue                  | What was found                                                                        | What we did                                                                         |
+| Issue                  | What was found                                                                        | What I did                                                                          |
 | ---------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
 | Status casing          | `active`, `Active`, `ACTIVE`, `Struck Off`, `STRIKE OFF`, `DORMANT`                   | Normalized to 4 values: Active / Strike Off / Under Liquidation / Dormant           |
 | Date formats           | `DD-MM-YYYY`, `MM/DD/YYYY`, `YYYY/MM/DD` (3 formats)                                  | Try each format in order; `11/16/2011` proves slash = MM/DD                         |
