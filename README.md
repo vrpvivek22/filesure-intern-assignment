@@ -178,7 +178,7 @@ Returns a single company by its MongoDB `_id`.
 
 ---
 
-## 🧹 Data Cleaning Decisions (based on actual CSV)
+## 🧹 Data Cleaning Decisions
 
 | Issue                  | What was found                                                                        | What we did                                                                         |
 | ---------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
